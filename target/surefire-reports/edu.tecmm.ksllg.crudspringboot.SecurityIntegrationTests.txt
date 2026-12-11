@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: edu.tecmm.ksllg.crudspringboot.SecurityIntegrationTests
+-------------------------------------------------------------------------------
+Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 19.55 s -- in edu.tecmm.ksllg.crudspringboot.SecurityIntegrationTests
